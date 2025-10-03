@@ -1,0 +1,267 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+section {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('/Images/Is\ Computer\ Science\ Considered\ an\ Elective\ in\ Education_.jpg');
+    background-position: scroll;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 500px;
+    padding: 15px 0px 40px 0px;
+}
+
+/* header */
+header img {
+    width: 60px;
+    border-radius: 50%;
+    margin-left: 10px;
+}
+header {
+    display: flex;
+    gap: 30px;
+    align-content: center;
+    color: white;
+}
+nav {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+nav a {
+    margin: auto;
+    text-decoration: none;
+    color: white;
+}
+nav a:hover {
+    color: rgb(3, 173, 3);
+}
+header i {
+    margin-top: 20px;
+}
+header button {
+    width: 150px;
+    margin-top: 5px;
+    padding: 10px 25px;
+    border-radius: 20px;
+    background-color: rgb(3, 173, 3);
+    color: white;
+}
+header button:hover {
+    background-color: whitesmoke;
+    color:rgb(3, 173, 3);
+    transform: translateY(-3px);
+    transition: transform 0.5s;
+}
+header h1 {
+    margin-right: auto;
+    margin-top: 10px;
+    color: rgb(3, 173, 3)
+}
+
+/* First-Section */
+.section1 {
+    text-align: center;
+    margin-top: 50px;
+    font-size: 25px;
+}
+.section1 span {
+    text-transform: uppercase;
+    color: rgb(3, 173, 3);
+}
+.section1 button {
+    margin-top: 5px;
+    padding: 10px 25px;
+    border-radius: 20px;
+    background-color: rgb(3, 173, 3);
+    color: white;
+}
+.section1 button:hover {
+    background-color: whitesmoke;
+    color:rgb(3, 173, 3);
+    transform: translateY(-3px);
+    transition: transform 0.5s;
+}
+.section1 h1 {
+    color: white;
+    font-family: "Poppins", sans-serif;
+}
+.section1 p {
+    color: white;
+    font-family: "inter", sans-serif;
+}
+
+/* Second-Section */
+.main {
+    padding: 20px;
+    height: 400px;
+}
+.main ,h2 {
+    text-align: center;
+}
+.main span {
+    color: rgb(3, 173, 3);
+}
+.content p {
+    color: black;
+}
+.content {
+    padding: 50px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    /* flex-wrap: wrap; */
+}
+.main-content {
+    border: 1px solid grey;
+    box-shadow: 0 4px 8px grey;
+    border-radius: 20px;
+    padding: 20px;
+    height: 200px;
+    box-sizing: border-box;
+}
+.main-content:hover {
+    transform: translateY(-10px);
+    transition: transform 0.5s;
+}
+
+/* Last-section */
+.last-section {
+    display: flex;
+}
+.section-media img {
+    width: 600px;
+    /* height: 700px; */
+    margin-left: 50px;
+}
+.section-content {
+    align-content: center;
+    box-sizing: border-box;
+}
+.section-content p{
+    color: black;
+}
+.second-content h2 {
+    float: left;
+}
+.section-content-details {
+    display: flex;
+    flex-direction: column;
+}
+.section-content .spa {
+    color: rgb(3, 173, 3);;
+}
+.section-content button {
+    margin-top: 5px;
+    padding: 10px 25px;
+    border-radius: 20px;
+    background-color: rgb(3, 173, 3);
+    color: white;
+}
+.section-content button:hover {
+    background-color: whitesmoke;
+    color:rgb(3, 173, 3);
+    transform: translateY(-3px);
+    transition: transform 0.5s;
+}
+.section-content-details .fa-solid {
+    color: #12a930;
+}
+
+
+/* Responsiveness */
+@media screen and (max-width: 768px) {
+    header {
+        gap: 20px;
+    }
+    nav a {
+        gap: 10px;
+    }
+    header button {
+        padding: 20px;
+    }
+
+    /* Second-section */
+    .main-content {
+        border: 1px solid grey;
+        height: auto;
+        width: 200px;
+    }
+    .content {
+        display: flex;
+        flex-wrap: wrap;
+        padding: 30px;
+        gap: 70px;
+    }
+    .main {
+        height: auto;
+    }
+
+    /* Last-section */
+    .last-section {
+        display: flex;
+        flex-direction: row;
+    }
+    .section-media img {
+        width: 300px;
+    }
+}
+
+/* Responsiveness for phone screen */
+@media screen and (max-width: 600px) {
+    header {
+        display: flex;
+        flex-direction: column;
+        gap: 0px;
+    }
+    header h1 {
+        margin: auto;
+        text-align: center;
+    }
+    header img {
+        margin-left: 120px;
+        width: 30px;
+    }
+    header button {
+        width: 100px;
+        padding: 5px;
+        align-self: center;
+    }
+    header i {
+       align-self: center;
+    }
+    nav {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    section {
+        width: 100%;
+    }
+
+    /* First section */
+    .section1 {
+        font-size: 15px;
+    }
+
+    /* Last section */
+    .last-section {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .section-media {
+        width: 100px;
+        margin-right: auto;
+    }
+    .section-content {
+        border: 1px solid whitesmoke;
+        border-radius: 20px;
+        padding: 10px;
+        box-sizing: border-box;
+        width: 300px;
+        height: 350px;
+    }
+}
